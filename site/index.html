@@ -218,7 +218,7 @@ function greeting(path,hash){
  let key='';
  try{key=decodeURIComponent(path).replace(/^\/+|\/+$/g,'').normalize('NFC')}catch{}
  if(params.get('guest'))return [(params.get('dear')||'').slice(0,40),params.get('guest').trim().slice(0,90)];
- if(!key||key.includes('/')||key.includes('.')||key.length>100)return ['',''];
+ if(!key||key.toLowerCase()==='wedding-meow-site'||key.includes('/')||key.includes('.')||key.length>100)return ['',''];
  const family=new Map([['мама','Дорогие наши родители'],['папа','Дорогие наши родители'],['родители','Дорогие наши родители'],['бабушка','Дорогая'],['дедушка','Дорогой']]);
  const q=key.toLowerCase();
  if(family.has(q))return [family.get(q),''];
