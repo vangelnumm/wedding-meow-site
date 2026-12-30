@@ -175,3 +175,127 @@ body{background:#faf7ef;color:#304e73}
  #day dl{max-width:min(520px,calc(100% - 32px))}
 }
 
+
+/* Reference-matched layout and high-resolution vector artwork */
+html { -webkit-text-size-adjust:100%; overflow-x:hidden; }
+body { overflow-x:hidden; background:#faf7ef; color:#304e73; }
+.opening {
+  width:100%; max-width:1000px; height:min(103vw,930px); min-height:0;
+  margin:0 auto; position:relative; display:block; overflow:hidden; isolation:isolate;
+  background:#faf7ef url("watercolor-hero.svg") center center / 100% 100% no-repeat !important;
+}
+.opening::before,.opening::after,#day::before,#day::after { content:none !important; display:none !important; }
+.opening header { height:auto; min-height:0; padding:62px 18px 12px; background:none !important; position:relative; }
+.opening header main { position:static; inset:auto; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:4px; }
+.opening header main>small { display:none; }
+.opening header h1 { font-family:"Marck Script",cursive; font-size:clamp(64px,9vw,100px); line-height:1.04; color:#38577f; }
+.opening header time { display:block; font:normal clamp(20px,2.4vw,27px)/1.4 Georgia,serif; letter-spacing:.22em; padding:8px 0 18px; color:#405c83; white-space:nowrap; }
+.opening header time::before,.opening header time::after { content:""; display:inline-block; width:clamp(42px,10vw,110px); height:1px; background:#8198b6; vertical-align:middle; margin:0 15px; }
+.opening nav {
+  position:relative; width:calc(100% - 36px); max-width:720px; margin:0 auto;
+  padding:10px 4px 14px; display:flex; flex-wrap:wrap; justify-content:center;
+  gap:0 clamp(12px,2.5vw,25px); background:transparent; border:0; border-bottom:1px solid #bdc9d6;
+}
+.opening nav a { font:10px/1.3 Georgia,serif; letter-spacing:.1em; color:#3b587d; padding:8px 0; text-decoration:none; white-space:nowrap; }
+#invite { background:transparent; padding:28px 20px 0; }
+#invite>small { display:none; }
+#hello { max-width:620px; margin:18px auto 0; font:clamp(44px,6vw,64px)/1.18 "Marck Script",cursive; color:#38577f; }
+#hello::after { content:""; display:block; width:min(440px,84%); height:1px; background:#aebdce; margin:10px auto 0; }
+#letter { max-width:570px; padding:18px 12px 0; margin:0 auto; border:0; font:italic clamp(18px,2.25vw,23px)/1.42 Georgia,serif; color:#304e73; }
+#couple-illustration { width:min(250px,58vw); margin:14px auto 0; padding:0; background:transparent; overflow:visible; }
+#couple-illustration img { display:block; width:100%; height:auto; object-fit:contain; filter:none; mix-blend-mode:normal; }
+#day {
+  position:relative; width:100%; max-width:1000px; margin:0 auto; padding:42px 20px 70px;
+  color:#304e73; background:#e6edf7 url("watercolor-program.svg") center top / 100% auto repeat-y !important;
+}
+#day>small { display:none; }
+#day h2 { font:clamp(48px,6vw,66px)/1.16 "Marck Script",cursive; margin:0 auto 28px; color:#38577f; border-bottom:1px solid #aebdce; width:min(440px,90%); padding-bottom:10px; }
+#day dl { display:grid; grid-template-columns:104px minmax(0,1fr); gap:0; max-width:520px; margin:0 auto; text-align:left; }
+#day dt { float:none; grid-column:1; font:italic 20px/1.6 Georgia,serif; text-align:center; padding:8px 14px 18px 0; border-right:1px solid #9aacc2; margin:0; }
+#day dd { grid-column:2; border:0; padding:8px 0 18px 22px; margin:0; font:18px/1.5 Georgia,serif; }
+#day dd a { font:9px/1.3 Georgia,serif; letter-spacing:.12em; text-decoration:underline; padding:8px 0; color:#38577f !important; }
+.flowers { display:none !important; }
+#invite,#day,#map,#dress,#rsvp,#details,#calendar,#ask { scroll-margin-top:16px; }
+@media(max-width:600px) {
+  .opening { height:103vw; min-height:330px; max-height:430px; background-size:100% 100% !important; }
+  .opening header { position:absolute; top:10.5%; left:0; right:0; padding:0 12px; }
+  .opening header main { gap:0; }
+  .opening header h1 { font-size:clamp(34px,10vw,40px); line-height:1; }
+  .opening header time { font-size:clamp(12px,3.4vw,14px); line-height:1.3; letter-spacing:.16em; padding:6px 0 0; }
+  .opening header time::before,.opening header time::after { width:24px; margin:0 6px; }
+  .opening nav { position:absolute; top:30.3%; left:10px; right:10px; width:auto; max-width:none; padding:0 3px 7px; margin:0; gap:0 8px; justify-content:center; border-bottom:1px solid #bdc9d6; }
+  .opening nav a { font:7px/1.3 Georgia,serif; letter-spacing:.015em; padding:4px 0; }
+  #invite { position:absolute; top:38%; left:0; right:0; padding:0; margin:0; }
+  #hello { width:100%; max-width:90%; margin:0 auto; font-size:clamp(21px,6.1vw,23px); line-height:1.1; }
+  #hello::after { width:52vw; margin:4px auto 0; }
+  #letter { width:50vw; max-width:50vw; padding:0; margin:9px auto 0; font-size:clamp(8.7px,2.45vw,9.3px); line-height:1.25; border:0; }
+  #couple-illustration { position:absolute; top:65.5%; left:0; right:0; width:34vw; max-width:128px; margin:0 auto; }
+  #day { padding:22px 14px 48px; background-size:100% auto !important; }
+  #day h2 { width:min(440px,90%); margin:0 auto 18px; font-size:clamp(27px,7.8vw,31px); line-height:1.15; padding-bottom:7px; }
+  #day dl { grid-template-columns:62px minmax(0,1fr); max-width:calc(100% - 10px); }
+  #day dt { font-size:11px; line-height:1.5; padding:6px 7px 12px 0; }
+  #day dd { font-size:10px; line-height:1.42; padding:6px 0 12px 11px; }
+  #day dd a { font-size:7px; }
+  .flowers { display:none !important; }
+}
+
+</style><script>if(location.protocol!=='file:')document.documentElement.style.setProperty('--garden','url(/garden.jpg)')</script>
+<div class="opening"><header><main><h1>Илья и Яна</h1><time datetime="2027-08-07">07.08.2027</time></main></header>
+<nav id="menu"><a href="#day">Программа</a><a href="#map">Адреса</a><a href="#dress">Дресс-код</a><a href="#rsvp">Анкета</a><a href="#details">Детали</a><a href="#calendar">Календарь</a><a href="#ask">Контакты</a></nav>
+<section id="invite"><small>Самара · Суббота · 7 августа 2027</small><h2 id="hello">Дорогие наши!</h2><p id="letter">Есть люди, без которых мы не представляем этот день. И вы в их числе. 7 августа мы станем семьёй и будем счастливы разделить с вами первые минуты этой истории.</p></section>
+<figure id="couple-illustration"><img src="couple-cats.svg" alt="Рисунок жениха и невесты с букетом и двумя котами" loading="lazy" decoding="async"></figure></div>
+<article id="day"><small>Время самарское</small><h2>Программа дня</h2><dl>
+<dt>14:30</dt><dd>Фотосессия на площади Славы. Присоединяйтесь к прогулке по желанию!<br><a style="color:inherit" href="https://yandex.ru/maps/?rtext=~Самара%2C%20площадь%20Славы&amp;rtt=pd" target="_blank" rel="noopener">Построить маршрут ↗</a></dd>
+<dt>15:30</dt><dd>Встречаемся у ЗАГСа</dd>
+<dt>16:10</dt><dd>Входим в зал торжественной регистрации</dd>
+<dt>16:40</dt><dd>Выходим из Дворца и отправляемся в Green Line</dd>
+<dt>17:00</dt><dd>Сбор гостей в Green Line</dd>
+<dt>17:30</dt><dd>Начало банкета</dd>
+<dt>≈ 23:00</dt><dd>Завершение вечера</dd></dl></article>
+<section id="map"><small>Самара</small><h2>Где встречаемся</h2><div class="places">
+<div><small>15:30 · Регистрация в 16:10</small><h3>Дворец бракосочетания</h3>443100, г. Самара, ул. Молодогвардейская, 238<iframe title="Карта — Дворец бракосочетания" loading="lazy" src="https://yandex.ru/map-widget/v1/?ll=50.122243%2C53.207995&amp;z=16&amp;pt=50.122243%2C53.207995%2Cpm2blm"></iframe><a target="_blank" rel="noopener" class="btn" href="https://yandex.ru/maps/?rtext=~53.207995%2C50.122243&amp;rtt=auto">Построить маршрут ↗</a><br><a target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=443100%2C%20%D0%B3.%20%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%2C%20%D1%83%D0%BB.%20%D0%9C%D0%BE%D0%BB%D0%BE%D0%B4%D0%BE%D0%B3%D0%B2%D0%B0%D1%80%D0%B4%D0%B5%D0%B9%D1%81%D0%BA%D0%B0%D1%8F%2C%20238">Открыть карту</a></div>
+<div><small>17:00 · Банкет в 17:30</small><h3>Green Line</h3>443011, г. Самара, ул. Советской Армии, д. 251, к. 3<div class="venue-note"><strong>Наш зал — «Жемчужный», 2 этаж.</strong><br>Пожалуйста, поднимайтесь на второй этаж: в «Оранжерее» на первом этаже в этот день будет проходить другая свадьба.</div><iframe title="Карта — Green Line" loading="lazy" src="https://yandex.ru/map-widget/v1/?ll=50.183399%2C53.2374&amp;z=16&amp;pt=50.183399%2C53.2374%2Cpm2blm"></iframe><a target="_blank" rel="noopener" class="btn" href="https://yandex.ru/maps/?rtext=~53.2374%2C50.183399&amp;rtt=auto">Построить маршрут ↗</a><br><a target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=443011%2C%20%D0%B3.%20%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%2C%20%D1%83%D0%BB.%20%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B9%20%D0%90%D1%80%D0%BC%D0%B8%D0%B8%2C%20%D0%B4.%20251%2C%20%D0%BA.%203">Открыть карту</a></div></div></section>
+<section id="dress"><small>Палитра нашей свадьбы</small><h2>Дресс-код</h2><p>В этот день у белого цвета будет особая роль — он станет частью образа невесты. Будем рады, если вы выберете для своего наряда один из этих оттенков или сочетание нескольких. Главное, чтобы вам было удобно обниматься и танцевать!</p><h3>Для девушек</h3>
+<div class="colors">
+<span><b style="background:#eddbdd"></b></span><span><b style="background:#daacb0"></b></span><span><b style="background:#dec8d1"></b></span><span><b style="background:#deadde"></b></span>
+<span><b style="background:#f4e8b3"></b></span><span><b style="background:#c9d4aa"></b></span><span><b style="background:#b4d3b3"></b></span><span><b style="background:#7f6452"></b></span>
+<span><b style="background:#edae77"></b></span><span><b style="background:#f2aa89"></b></span><span><b style="background:#d6c3ac"></b></span><span><b style="background:#bba996"></b></span>
+<span><b style="background:#d8e3f4"></b></span><span><b style="background:#b9cfe3"></b></span><span><b style="background:#99adc3"></b></span><span><b style="background:#536784"></b></span></div>
+<h3>Для мужчин</h3><div class="colors">
+<span><b style="background:#e9e9e9"></b></span><span><b style="background:#e1d8c8"></b></span><span><b style="background:#d8c2ac"></b></span><span><b style="background:#bbaa99"></b></span>
+<span><b style="background:#36353a"></b></span><span><b style="background:#75777a"></b></span><span><b style="background:#b2b6ba"></b></span><span><b style="background:#7f6452"></b></span>
+<span><b style="background:#d5e0f1"></b></span><span><b style="background:#b9cee5"></b></span><span><b style="background:#99acc3"></b></span><span><b style="background:#536784"></b></span></div></section>
+
+<section id="rsvp"><img class="flowers" src="https://freesvg.org/img/1546457576.png" alt="Винтажная иллюстрация розы"><small>Пожалуйста, ответьте до 1 июня 2027</small><h2>Анкета гостя</h2><p>Мы готовимся к празднику и будем благодарны, если вы сообщите, сможете ли разделить этот день с нами.</p><a class="btn" href="https://forms.yandex.ru/u/6b3296752c4f89c402dd8b34" target="_blank" rel="noopener">Заполнить анкету ↗</a><p class="rsvp-note">Анкета откроется отдельно в Яндекс Формах.</p></section>
+<div class="info-pair"><section id="details"><h2>Детали</h2><p>Просим не отягощать себя выбором цветов и подарков! Наилучший подарок для нас — ваше присутствие и тёплые слова!</p><p>Если хотите преподнести ценный и нужный подарок, мы будем очень благодарны за вклад в бюджет нашей молодой семьи.</p></section>
+<section id="calendar"><small>Календарь</small><h2>Август 2027</h2><a class="calendar-add" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%D0%A1%D0%B2%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0%20%D0%98%D0%BB%D1%8C%D0%B8%20%D0%B8%20%D0%AF%D0%BD%D1%8B&amp;dates=20270807%2F20270808&amp;details=%D0%A1%D0%B2%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0%20%D0%98%D0%BB%D1%8C%D0%B8%20%D0%B8%20%D0%AF%D0%BD%D1%8B%20%E2%80%94%207%20%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0%202027%20%D0%B3%D0%BE%D0%B4%D0%B0.&amp;location=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0&amp;ctz=Europe%2FSamara" target="_blank" rel="noopener">Сохраняйте дату · нажмите, чтобы добавить в календарь</a><table class="calendar" aria-label="Календарь на август 2027"><thead><tr><th>Пн</th><th>Вт</th><th>Ср</th><th>Чт</th><th>Пт</th><th>Сб</th><th>Вс</th></tr></thead><tbody>
+<tr><td></td><td></td><td></td><td></td><td></td><td> </td><td>1</td></tr>
+<tr><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td><a class="wedding-day-link" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%D0%A1%D0%B2%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0%20%D0%98%D0%BB%D1%8C%D0%B8%20%D0%B8%20%D0%AF%D0%BD%D1%8B&amp;dates=20270807%2F20270808&amp;details=%D0%A1%D0%B2%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0%20%D0%98%D0%BB%D1%8C%D0%B8%20%D0%B8%20%D0%AF%D0%BD%D1%8B%20%E2%80%94%207%20%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82%D0%B0%202027%20%D0%B3%D0%BE%D0%B4%D0%B0.&amp;location=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0&amp;ctz=Europe%2FSamara" target="_blank" rel="noopener" aria-label="Добавить свадьбу 7 августа в Google Календарь"><span class="wedding-day">7</span></a></td><td>8</td></tr>
+<tr><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td></tr>
+<tr><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td><td>21</td><td>22</td></tr>
+<tr><td>23</td><td>24</td><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td></tr>
+<tr><td>30</td><td>31</td><td></td><td></td><td></td><td></td><td></td></tr>
+</tbody></table><p>До встречи 7 августа!</p></section></div>
+<footer id="ask"><h2 style="font-size:clamp(34px,5vw,52px)">Вопросы и предложения</h2><p>По всем вопросам вы можете обращаться к жениху или невесте.</p><p>Если ваше поздравление креативное и требует подготовки, свяжитесь с Лизой по телефону: <a style="font:normal clamp(20px,5vw,28px) Georgia;letter-spacing:.03em;white-space:nowrap" href="tel:+79021579755">+7 (902) 157-97-55</a> или напишите в ТГ: <a style="font:normal clamp(20px,5vw,28px) Georgia;letter-spacing:.03em;white-space:nowrap" href="https://t.me/likliw_wil" target="_blank" rel="noopener">@likliw_wil</a>.</p>С любовью, Илья и Яна<br><a href="#menu">Вернуться к меню ↑</a></footer>
+<script>
+function greeting(path,hash){
+ const params=new URLSearchParams(hash.slice(1));
+ let key='';
+ try{key=decodeURIComponent(path).replace(/^\/+|\/+$/g,'').normalize('NFC')}catch{}
+ if(params.get('guest'))return [(params.get('dear')||'').slice(0,40),params.get('guest').trim().slice(0,90)];
+ if(!key||key.toLowerCase()==='wedding-meow-site'||key.includes('/')||key.includes('.')||key.length>100)return ['',''];
+ const family=new Map([['мама','Дорогие наши родители'],['папа','Дорогие наши родители'],['родители','Дорогие наши родители'],['бабушка','Дорогая'],['дедушка','Дорогой']]);
+ const q=key.toLowerCase();
+ if(family.has(q))return [family.get(q),''];
+ let words=key.split('-').filter(Boolean),dear='';
+ if(['дорогая','дорогой','дорогие'].includes(words[0]?.toLowerCase()))dear=words.shift().toLowerCase();
+ const cap=v=>v.charAt(0).toUpperCase()+v.slice(1);
+ return [cap(dear),words.map(w=>w==='и'?w:cap(w)).join(' ')];
+}
+const [dear,who]=greeting(location.pathname,location.hash);
+if(dear||who)document.querySelector('#hello').textContent=[dear,who].filter(Boolean).join(' ')+'!';
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
+ const target=document.querySelector(a.getAttribute('href'));
+ if(target){e.preventDefault();target.scrollIntoView({behavior:'smooth'});}
+}));
+</script></html>
